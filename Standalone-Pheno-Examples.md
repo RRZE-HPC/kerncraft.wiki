@@ -71,7 +71,7 @@ likwid_markerStopRegion("jacobi");
 Of course, we also must account for the repetition loop in our `kc-pheno` command:
 ```bash
 kc-pheno ./jacobi --machine IvyBridgeEP_E5-2690v2.yml --flops 4 -D N 1000 -D M 1000 \
-     --loop 1:999 --loop 1:999 --repetitions 100 --marker
+     --loop 1:999 --loop 1:999 --repetitions 1000 --marker
 ```
 
 <details><summary><i>Example Output</i></summary>
