@@ -14,7 +14,7 @@ This benchmarking tool is an extension to the ``kerncraft`` toolkit. Hence, it i
 
 3. Run the standalone benchmark tool.
 
-Examples that elucidate the usage of the stand-alone benchmarking tool can be found [[here|Stanalone Pheno/Examples]].
+Examples that elucidate the usage of the stand-alone benchmarking tool can be found [[here|Standalone Pheno Examples]].
 
 ## Basic Usage
 
